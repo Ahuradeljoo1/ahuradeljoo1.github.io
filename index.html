@@ -54,6 +54,14 @@
 
   <main id="main">
     <!-- Text below is only a fallback. Edit it in js/config.js. -->
+    <figure class="portrait">
+        <!-- PROFILE PHOTO: replace the file assets/profile.webp with your own
+             photo (same name, portrait 4:5, about 800x1000px).
+             Or change "profileImage" in js/config.js. -->
+        <div class="portrait-frame">
+          <img id="profile-image" src="assets/profile.webp" alt="Portrait of Ahura" width="400" height="600" fetchpriority="high">
+        </div>
+      </figure>
     <section class="hero container" id="top" aria-labelledby="hero-headline">
       <div class="hero-copy">
         <p class="eyebrow" id="hero-label">AI Engineer / Problem Solver</p>
@@ -66,14 +74,6 @@
         <p class="availability" id="availability" hidden><span class="dot" aria-hidden="true"></span><span id="availability-text"></span></p>
       </div>
 
-      <figure class="portrait">
-        <!-- PROFILE PHOTO: replace the file assets/profile.webp with your own
-             photo (same name, portrait 4:5, about 800x1000px).
-             Or change "profileImage" in js/config.js. -->
-        <div class="portrait-frame">
-          <img id="profile-image" src="assets/profile.webp" alt="Portrait of Ahura" width="800" height="1000" fetchpriority="high">
-        </div>
-      </figure>
     </section>
 
     <section class="section container about" id="about" aria-labelledby="about-title">
