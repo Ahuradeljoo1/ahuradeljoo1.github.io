@@ -26,7 +26,7 @@ const portfolioConfig = {
   // ---------- Profile picture ----------
   // Put your photo in the "assets" folder. Portrait shape (4:5) looks best.
   // Use a relative path (no leading "/"), so it works on GitHub Pages.
-  profileImage: "assets/Ahura).jpg",
+  profileImage: "assets/Ahura.jpg",
   profileImageAlt: "Portrait of Ahura",
 
   // ---------- "Open to opportunities" badge ----------
